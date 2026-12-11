@@ -29,7 +29,7 @@
 #### 📝 News
 
 - 2026/12-[Stay tuned.](https://www.taylorswift.com)
-- 2024/03-1 paper was published in Environmental Pollution.
+- 2024/03-[One paper in Environmental Pollution](https://www.sciencedirect.com/science/article/pii/S0269749124001751)
 
 </td>
 <td valign="top" width="48%">
