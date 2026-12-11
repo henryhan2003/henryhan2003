@@ -42,7 +42,9 @@
 
 #### 🏫 Projects
 
-- **Project Leader** — [SDU OJ](https://www.sduoj.best/): Shandong University Online Judge, a competitive-programming platform
+- **Project Leader** — [后端](https://www.sduoj.best/): Stay tuned.
+- **Project Leader** — [Agent](https://www.sduoj.best/): Stay tuned.
+- **Project Leader** — [电科院](https://www.sduoj.best/): Stay tuned.
 
 </td>
 </tr>
