@@ -5,7 +5,7 @@
   <p>
     <a href="https://rerankerguo.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/e6edf3"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/1f2328"><img src="https://cdn.simpleicons.org/github/6e7781" height="18" align="texttop" alt="" /></picture> Homepage</a>
     &nbsp;
-    <a href="https://xhslink.com/m/8xTk1oSLmdz"><img src="./assets/xhs.svg" height="18" align="texttop" alt="" /> XHS</a>
+    <a href="https://www.xiaohongshu.com/user/profile/642c21a30000000010028fdc"><img src="./assets/xhs.svg" height="18" align="texttop" alt="" /> XHS</a>
     &nbsp;
     <a name="wechat"><img src="https://cdn.simpleicons.org/wechat/07C160" height="18" align="texttop" alt="" /></a> WeChat 18852767101
     &nbsp;
