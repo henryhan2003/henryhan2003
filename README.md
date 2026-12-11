@@ -28,7 +28,7 @@
 
 #### 📝 News
 
-- [Stay tuned.](https://mp.weixin.qq.com/s/SN0VVYCD5U9nzXDGUFGxxw)
+- [Stay tuned.](https://www.taylorswift.com)
 
 </td>
 <td valign="top" width="48%">
