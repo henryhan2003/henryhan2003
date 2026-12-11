@@ -28,7 +28,7 @@
 
 #### 📝 News
 
-- [禹思｜我与学长聊创训](https://mp.weixin.qq.com/s/SN0VVYCD5U9nzXDGUFGxxw)
+- [Stay tuned.](https://mp.weixin.qq.com/s/SN0VVYCD5U9nzXDGUFGxxw)
 
 </td>
 <td valign="top" width="48%">
