@@ -29,21 +29,18 @@
 #### 📝 Blog
 
 - [Iterating on Agents: Benchmark → Strategy → Ship](https://mp.weixin.qq.com/s/0YFG-J2ZWwRO4lTP7f1JDA)
-- [Becoming a True AI Native Coder](https://mp.weixin.qq.com/s/xLgonEJ9cCH0LaLpw76_3g)
-- [Bringing AI into Real Projects](https://mp.weixin.qq.com/s/X-34ggGNzJsBaT3-e-9y3Q)
-- [On AI Agent Design](https://mp.weixin.qq.com/s/3DGLUjQ_KP5heVbf3PTTZA)
 
 </td>
 <td valign="top" width="48%">
 
 #### 🏆 Awards
 
-- **Scholarship** (Ministry of Education, 2023)
+- **National Scholarship** (Ministry of Education, 2024)
 
 
 #### 🏫 Campus Projects
 
-- **Project Leader** — [SEU OJ](https://www.seuoj.best/): Southeast University Online Judge, a competitive-programming platform
+- **Project Leader** — [SDU OJ](https://www.seuoj.best/): Shandong University Online Judge, a competitive-programming platform
 
 </td>
 </tr>
