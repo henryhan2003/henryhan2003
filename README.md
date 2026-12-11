@@ -36,7 +36,7 @@
 #### 🏆 Awards
 
 - **National Scholarship** (Ministry of Education, 2024)
-- **Acadamic Scholarship*2** (Shandong University, 2021-2025)
+- **Acadamic Scholarship*2** (Shandong University, 2025-2027)
 - **Acadamic Scholarship*4** (Hohai University, 2021-2025)
 
 #### 🏫 Projects
